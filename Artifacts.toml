@@ -1,54 +1,54 @@
 [[Mingw]]
-arch = "x86_64"
-git-tree-sha1 = "dada5c943a98dbca8d2ce2b5ec3647033f54480b"
+arch = "i686"
+git-tree-sha1 = "2bd4c1e82d18c8e6728d3d95d1c5af55cabf949e"
 os = "windows"
 
     [[Mingw.download]]
-    sha256 = "5d768b171778a3351eff3538b5a9486f3b6287274d1594e0f8685f2036b572bb"
-    url = "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/v11.0.0/Mingw-v11.0.0-x86_64-w64-mingw32.tar.gz"
+    sha256 = "b250a66cccd70196e9fec3af06da57e9b0d5caaedcca9648ce768f620a746eb0"
+    url = "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/Mingw-v11.0.1/Mingw-Mingw-v11.0.1-i686-w64-mingw32.tar.gz"
 [[Mingw]]
-arch = "i686"
-git-tree-sha1 = "3e3b024bb0877cd6cc70b2174a7d973c55cb4673"
+arch = "x86_64"
+git-tree-sha1 = "cc1482e5991c1d930a288f80b6aeff6c0907b49b"
 os = "windows"
 
     [[Mingw.download]]
-    sha256 = "579ac74a66e55616ca0249d79cad1869e7b1b08b0322cc6262263fe6009bc664"
-    url = "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/v11.0.0/Mingw-v11.0.0-i686-w64-mingw32.tar.gz"
+    sha256 = "e2b9753cba3b4151902d524df10f03c0d31f57a9745f48f9c05a1bcaa8d391da"
+    url = "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/Mingw-v11.0.1/Mingw-Mingw-v11.0.1-x86_64-w64-mingw32.tar.gz"
 
 [[Mingw-build_log]]
-arch = "x86_64"
-git-tree-sha1 = "bf8e51b4457931d622112282533e7a7e15af99b9"
+arch = "i686"
+git-tree-sha1 = "04dc809e195abea60b9acccbb5ad90679ec55413"
 lazy = true
 os = "windows"
 
     [[Mingw-build_log.download]]
-    sha256 = "664716fe6d6261b73d2748c36a7218a56c4ee6630b518e004863c2dac5626f5b"
-    url = "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/v11.0.0/Mingw-build_log-v11.0.0-x86_64-w64-mingw32.tar.gz"
+    sha256 = "5230339b3a738396b0567ad6472467a6e8df7f957db5904fec9fb07067d4770a"
+    url = "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/Mingw-v11.0.1/Mingw-build_log-v11.0.1-i686-w64-mingw32.tar.gz"
 [[Mingw-build_log]]
-arch = "i686"
-git-tree-sha1 = "d33a0bdce40a7e7f4f231e1af663e24114b3b1bb"
+arch = "x86_64"
+git-tree-sha1 = "6c110f1e7fdf0a1d00f5e7116f9031aef4e0a5e5"
 lazy = true
 os = "windows"
 
     [[Mingw-build_log.download]]
-    sha256 = "61f9426aca901b1466710b1dc6632bc1940fdfa8fa9e6d1ebb4af65bb11f9857"
-    url = "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/v11.0.0/Mingw-build_log-v11.0.0-i686-w64-mingw32.tar.gz"
+    sha256 = "dfaba5bf2ad117666b783229aa522da25099d378d1c70424ac1e96eab9258c26"
+    url = "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/Mingw-v11.0.1/Mingw-build_log-v11.0.1-x86_64-w64-mingw32.tar.gz"
 
-[[Mingw-extract_log]]
-arch = "x86_64"
-git-tree-sha1 = "6dcf597ae62eadf783dee7046c1f5799417623cf"
-lazy = true
-os = "windows"
-
-    [[Mingw-extract_log.download]]
-    sha256 = "d63825cede53360961c3157b303fd70492020a6d0b9777dfbc1dfd24d1f5df28"
-    url = "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/v11.0.0/Mingw-extract_log-v11.0.0-x86_64-w64-mingw32.tar.gz"
 [[Mingw-extract_log]]
 arch = "i686"
-git-tree-sha1 = "3a3cdd5f02b25ee6b11289821540c82c340403e3"
+git-tree-sha1 = "6b3fc121571c6bdcb28bacfc84ba59cb938cfbc3"
 lazy = true
 os = "windows"
 
     [[Mingw-extract_log.download]]
-    sha256 = "af99cb9802569005f3d097ffde0edbdbe7ff8133b7f2e9c9c406a92e146d3491"
-    url = "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/v11.0.0/Mingw-extract_log-v11.0.0-i686-w64-mingw32.tar.gz"
+    sha256 = "47cfbceaef3d4fc561cfd64d063564dc0b24adf117a7c4fda3bd9332b81cb1cc"
+    url = "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/Mingw-v11.0.1/Mingw-extract_log-v11.0.1-i686-w64-mingw32.tar.gz"
+[[Mingw-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "007bbeaa6e23533bf6e86c005eaff025b7ac2141"
+lazy = true
+os = "windows"
+
+    [[Mingw-extract_log.download]]
+    sha256 = "1420e1f443b64395c133bcbff77db9854a9d77c2b1d8d96a6e660cc7accf3eee"
+    url = "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/Mingw-v11.0.1/Mingw-extract_log-v11.0.1-x86_64-w64-mingw32.tar.gz"

@@ -1,6 +1,6 @@
+version = "11.0.1"
 name = "Mingw_jll"
 uuid = "2d94bacf-4d71-535d-a47c-45e808015115"
-version = "11.0.0"
 
 [deps]
 Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
@@ -9,4 +9,4 @@ Artifacts = "56f22d72-fd6d-98f1-02f0-08ddc0907c33"
 
 [compat]
 julia = "1.6"
-LazyJLLWrappers = "1.0.0"
+LazyJLLWrappers = "1.2.2"

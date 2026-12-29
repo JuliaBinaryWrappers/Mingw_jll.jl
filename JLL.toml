@@ -1,4 +1,4 @@
-version = "11.0.1"
+version = "11.0.2"
 format_version = "1.0"
 name = "Mingw"
 julia_compat = "1.6"
@@ -12,11 +12,11 @@ lazy = "false"
 src_version = "11.0.1"
 
     [builds.artifact]
-    treehash = "sha1:2bd4c1e82d18c8e6728d3d95d1c5af55cabf949e"
+    treehash = "sha1:59c1251cde21435dd1c811b34e7e038d40eb6f28"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:b250a66cccd70196e9fec3af06da57e9b0d5caaedcca9648ce768f620a746eb0"
-        url = "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/Mingw-v11.0.1/Mingw-Mingw-v11.0.1-i686-w64-mingw32.tar.gz"
+        tarball_hash = "sha256:ba6276aeff44674c36e9965598d74089148661191101d06ab56edcaaa1f6fb8a"
+        url = "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/Mingw-v11.0.2/Mingw.v11.0.2.i686-w64-mingw32.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -52,22 +52,25 @@ src_version = "11.0.1"
     deps = []
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:6b3fc121571c6bdcb28bacfc84ba59cb938cfbc3"
+    treehash = "sha1:51abca7aa8e428923df971262978752ac75307dd"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:47cfbceaef3d4fc561cfd64d063564dc0b24adf117a7c4fda3bd9332b81cb1cc"
-        url = "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/Mingw-v11.0.1/Mingw-extract_log-v11.0.1-i686-w64-mingw32.tar.gz"
+        tarball_hash = "sha256:cadfdb766cd10af2fd5ae8b24e7c51640ef15333db63346d9708bb8bfbdf5dd6"
+        url = "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/Mingw-v11.0.2/Mingw-extract_log.v11.0.2.i686-w64-mingw32.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:04dc809e195abea60b9acccbb5ad90679ec55413"
+    treehash = "sha1:0a7d20cab7d9b05ad491442e5a44d9abe3dbfb1d"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:5230339b3a738396b0567ad6472467a6e8df7f957db5904fec9fb07067d4770a"
-        url = "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/Mingw-v11.0.1/Mingw-build_log-v11.0.1-i686-w64-mingw32.tar.gz"
+        tarball_hash = "sha256:0d66984de18e110ba9293108c73813cfff3acd688b38276b41d1981c35305d11"
+        url = "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/Mingw-v11.0.2/Mingw-build_log.v11.0.2.i686-w64-mingw32.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:fc05e1af7513b31119bb9cb45f1c4efafc4901b1"
     url = "https://sourceforge.net/projects/mingw-w64/files/mingw-w64/mingw-w64-release/mingw-w64-v11.0.1.tar.bz2"
+    [[builds.sources]]
+    treehash = "sha1:94925970f7fb2d27ce30c39083033c3287cc13f1"
+    url = "/cache/build/yggy-amdci7-1/julialang/yggdrasil/M/Mingw/bundled"
 
     [builds.callback_defs]
 [[builds]]
@@ -78,11 +81,11 @@ lazy = "false"
 src_version = "11.0.1"
 
     [builds.artifact]
-    treehash = "sha1:cc1482e5991c1d930a288f80b6aeff6c0907b49b"
+    treehash = "sha1:c5aebdd3d30cb184b0fe79f7cb421e7f78a70c12"
 
         [[builds.artifact.download_sources]]
-        tarball_hash = "sha256:e2b9753cba3b4151902d524df10f03c0d31f57a9745f48f9c05a1bcaa8d391da"
-        url = "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/Mingw-v11.0.1/Mingw-Mingw-v11.0.1-x86_64-w64-mingw32.tar.gz"
+        tarball_hash = "sha256:5bc309f7c98064a9996ff250da252ea42c42c1a18882a8f28a3d45f2595fc344"
+        url = "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/Mingw-v11.0.2/Mingw.v11.0.2.x86_64-w64-mingw32.tar.gz"
 
     [[builds.licenses]]
     filename = "COPYING"
@@ -118,21 +121,24 @@ src_version = "11.0.1"
     deps = []
 
     [builds.auxilliary_artifacts.extract_log]
-    treehash = "sha1:007bbeaa6e23533bf6e86c005eaff025b7ac2141"
+    treehash = "sha1:6c08a2ceb27e92a894c9aa37641838d7f0a2894b"
 
         [[builds.auxilliary_artifacts.extract_log.download_sources]]
-        tarball_hash = "sha256:1420e1f443b64395c133bcbff77db9854a9d77c2b1d8d96a6e660cc7accf3eee"
-        url = "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/Mingw-v11.0.1/Mingw-extract_log-v11.0.1-x86_64-w64-mingw32.tar.gz"
+        tarball_hash = "sha256:afd2cfcbab495e667c7a210be6025936c7cafb394ce73ebde86a872c08d61d62"
+        url = "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/Mingw-v11.0.2/Mingw-extract_log.v11.0.2.x86_64-w64-mingw32.tar.gz"
 
     [builds.auxilliary_artifacts.build_log]
-    treehash = "sha1:6c110f1e7fdf0a1d00f5e7116f9031aef4e0a5e5"
+    treehash = "sha1:91c47b072ebc3e5fd3905a44ab4557938d2275b0"
 
         [[builds.auxilliary_artifacts.build_log.download_sources]]
-        tarball_hash = "sha256:dfaba5bf2ad117666b783229aa522da25099d378d1c70424ac1e96eab9258c26"
-        url = "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/Mingw-v11.0.1/Mingw-build_log-v11.0.1-x86_64-w64-mingw32.tar.gz"
+        tarball_hash = "sha256:5484cebdff33be301e41112005fb1956d58348c15b2d068b90d43e3c3bd03396"
+        url = "https://github.com/JuliaBinaryWrappers/Mingw_jll.jl/releases/download/Mingw-v11.0.2/Mingw-build_log.v11.0.2.x86_64-w64-mingw32.tar.gz"
 
     [[builds.sources]]
     treehash = "sha1:fc05e1af7513b31119bb9cb45f1c4efafc4901b1"
     url = "https://sourceforge.net/projects/mingw-w64/files/mingw-w64/mingw-w64-release/mingw-w64-v11.0.1.tar.bz2"
+    [[builds.sources]]
+    treehash = "sha1:94925970f7fb2d27ce30c39083033c3287cc13f1"
+    url = "/cache/build/yggy-amdci7-2/julialang/yggdrasil/M/Mingw/bundled"
 
     [builds.callback_defs]
